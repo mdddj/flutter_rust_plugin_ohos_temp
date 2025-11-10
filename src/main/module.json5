@@ -1,0 +1,7 @@
+{
+  module: {
+    name: "REPLACE_PLUGIN_NAME",
+    type: "har",
+    deviceTypes: ["default", "tablet"],
+  },
+}

@@ -1,1 +1,4 @@
 # flutter_rust_plugin_ohos_temp
+
+
+需要替换REPLACE_PLUGIN_NAME成插件名称
